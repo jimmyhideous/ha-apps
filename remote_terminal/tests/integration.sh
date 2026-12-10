@@ -44,7 +44,7 @@ mkdir -p "${DATA}/www/addons/self/options"
 echo "{\"result\": \"ok\", \"data\": ${OPTIONS}}" > "${DATA}/www/addons/self/options/config"
 echo "{\"result\": \"ok\", \"data\": {\"slug\": \"remote_terminal\", \"ingress\": true, \"ingress_entry\": \"${INGRESS_ENTRY}\", \"ingress_port\": 8099}}" \
     > "${DATA}/www/addons/self/info"
-cp -r "${DATA}/www/addons" "${DATA}/www/apps"
+cp -R "${DATA}/www/addons" "${DATA}/www/apps"
 sudo chown -R root:root "${DATA}"
 sudo chmod 755 "${DATA}"
 docker run -d --name supervisor --network "${NET}" -v "${DATA}/www:/www:ro" "${BUSYBOX_IMAGE}" \
