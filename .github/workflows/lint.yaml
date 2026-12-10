@@ -56,6 +56,7 @@ jobs:
           additional_files: run finish
           # Notes and style suggestions show in the log without failing the check.
           severity: warning
+          version: v0.12.0
         env:
           SHELLCHECK_OPTS: -s bash
 
