@@ -6,7 +6,7 @@ FROM ${BUILD_FROM}
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # GitHub release tag without "v"; updated by Renovate.
-ARG ALLOY_VERSION=1.22.1
+ARG ALLOY_VERSION=1.23.0
 ARG TARGETARCH
 
 # sha256sum -c finds the download by name in the working directory.
