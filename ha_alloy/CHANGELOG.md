@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.7
+
+- Update grafana/alloy to 1.23.0.
+
 ## 1.2.6
 
 - Update grafana/alloy to 1.22.1.
